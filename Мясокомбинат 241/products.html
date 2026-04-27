@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Мясокомбинат 241 - Продукция</title>
+    <!-- Font Awesome 6 (иконки) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Google Fonts Literata + Montserrat -->
+    <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600;7..72,700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style-products.css">
+</head>
+<body>
+
+<!-- ХЕДЕР (логотип + название по центру + кнопки) -->
+<div class="header">
+    <div class="container header-inner">
+        <div class="logo-area">
+            <img src="лого.jpg" alt="Логотип" class="logo-img">
+        </div>
+        <div class="company-name">Мясокомбинат 241</div>
+        <div class="auth-buttons">
+            <a href="#" class="auth-btn">ВХОД</a>
+            <a href="#" class="auth-btn">Регистрация</a>
+        </div>
+    </div>
+</div>
+
+<div class="page-title-block">
+    <div class="container">
+        <div class="products-nav">
+            <a href="index.html" class="nav-link">←</a>
+        </div>
+        <h1 class="page-title">Продукция</h1>
+    </div>
+</div>
+
+<!-- ОСНОВНОЙ КОНТЕНТ: поиск + фильтры + карточки товаров -->
+<div class="main-content">
+    <div class="container">
+        <!-- Блок поиска и фильтров -->
+        <div class="search-filter-wrapper">
+            <div class="search-area">
+                <div class="search-icon-circle">
+                    <i class="fas fa-search"></i>
+                </div>
+                <input type="text" class="search-input" placeholder="">
+            </div>
+            <button class="filter-btn">ФИЛЬТРЫ</button>
+        </div>
+
+        <!-- Сетка карточек товаров (12 штук) -->
+        <div class="products-catalog">
+            <!-- Карточка 1 -->
+            <div class="product-card-white">
+                <img src="МЯС1.png" alt="СВИНИНА" class="product-img" onerror="this.src='https://placehold.co/300x200?text=МЯС1.png'">
+                <div class="product-card-content">
+                    <h3 class="product-card-title">СВИНИНА</h3>
+                    <p class="product-card-desc">Шприцевание рассолом с розмарином и чесноком, легкое отбивание</p>
+                </div>
+            </div>
+            <!-- Карточка 2 -->
+            <div class="product-card-white">
+                <img src="МЯС2.png" alt="ГОВЯДИНА" class="product-img" onerror="this.src='https://placehold.co/300x200?text=МЯС2.png'">
+                <div class="product-card-content">
+                    <h3 class="product-card-title">ГОВЯДИНА</h3>
+                    <p class="product-card-desc">Нарезка поперек волокон, маринад из сметаны и перца</p>
+                </div>
+            </div>
+            <!-- Карточка 3 -->
+            <div class="product-card-white">
+                <img src="МЯС3.png" alt="ГОВЯДИНА" class="product-img" onerror="this.src='https://placehold.co/300x200?text=МЯС3.png'">
+                <div class="product-card-content">
+                    <h3 class="product-card-title">ШНИЦЕЛЬ</h3>
+                    <p class="product-card-desc">Двойная панировка (сухарь + пармезан)</p>
+                </div>
+            </div>
+            <!-- Карточка 4 -->
+            <div class="product-card-white">
+                <img src="МЯС4.png" alt="МЕДАЛЬОНЫ" class="product-img" onerror="this.src='https://placehold.co/300x200?text=МЯС4.png'">
+                <div class="product-card-content">
+                    <h3 class="product-card-title">ОКОРОК</h3>
+                    <p class="product-card-desc">Запечёный пласт с последующей нарезкой сломкой в вакууме</p>
+                </div>
+            </div>
+            <!-- Карточка 5 -->
+            <div class="product-card-white">
+                <img src="МЯС5.png" alt="ШНИЦЕЛЬ" class="product-img" onerror="this.src='https://placehold.co/300x200?text=МЯС5.png'">
+                <div class="product-card-content">
+                    <h3 class="product-card-title">ГОВЯДИНА</h3>
+                    <p class="product-card-desc">Внутри кусочек замороженного масла</p>
+                </div>
+            </div>
+            <!-- Карточка 6 -->
+            <div class="product-card-white">
+                <img src="МЯС6.png" alt="БИТОЧКИ" class="product-img" onerror="this.src='https://placehold.co/300x200?text=МЯС6.png'">
+                <div class="product-card-content">
+                    <h3 class="product-card-title">МЕДАЛЬОНЫ</h3>
+                    <p class="product-card-desc">Горчичная глазурь перед заморозкой</p>
+                </div>
+            </div>
+            <!-- Карточка 7 -->
+            <div class="product-card-white">
+                <img src="МЯС7.png" alt="ЛОПАТКА" class="product-img" onerror="this.src='https://placehold.co/300x200?text=МЯС7.png'">
+                <div class="product-card-content">
+                    <h3 class="product-card-title">БИТОЧКИ</h3>
+                    <p class="product-card-desc">Творог внутри как начинка</p>
+                </div>
+            </div>
+            <!-- Карточка 8 -->
+            <div class="product-card-white">
+                <img src="МЯС8.png" alt="ИНДЕЙКА" class="product-img" onerror="this.src='https://placehold.co/300x200?text=МЯС8.png'">
+                <div class="product-card-content">
+                    <h3 class="product-card-title">ЛОПАТКА</h3>
+                    <p class="product-card-desc">Запекание 20 мин + шоковая заморозка</p>
+                </div>
+            </div>
+            <!-- Карточка 9 -->
+            <div class="product-card-white">
+                <img src="МЯС9.png" alt="СВИННЫЕ УШИ" class="product-img" onerror="this.src='https://placehold.co/300x200?text=МЯС9.png'">
+                <div class="product-card-content">
+                    <h3 class="product-card-title">ИНДЕЙКА</h3>
+                    <p class="product-card-desc">Стерилизация в тубе, без консервантов</p>
+                </div>
+            </div>
+            <!-- Карточка 10 -->
+            <div class="product-card-white">
+                <img src="МЯС10.png" alt="ЯЗЫК" class="product-img" onerror="this.src='https://placehold.co/300x200?text=МЯС10.png'">
+                <div class="product-card-content">
+                    <h3 class="product-card-title">СВИННЫЕ УШИ</h3>
+                    <p class="product-card-desc">Варка в пиве + сушка до хруста + вакуум</p>
+                </div>
+            </div>
+            <!-- Карточка 11 -->
+            <div class="product-card-white">
+                <img src="МЯС11.png" alt="ЖЕЛУДКИ" class="product-img" onerror="this.src='https://placehold.co/300x200?text=МЯС11.png'">
+                <div class="product-card-content">
+                    <h3 class="product-card-title">ЯЗЫК</h3>
+                    <p class="product-card-desc">Варка с овощами, нарезка на гастроемкость</p>
+                </div>
+            </div>
+            <!-- Карточка 12 -->
+            <div class="product-card-white">
+                <img src="МЯС12.png" alt="КАРЕ ЯГНЕНКА" class="product-img" onerror="this.src='https://placehold.co/300x200?text=МЯС12.png'">
+                <div class="product-card-content">
+                    <h3 class="product-card-title">ЖЕЛУДКИ</h3>
+                    <p class="product-card-desc">Отбивание + чесночный сок + мультиварка</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ФУТЕР -->
+<footer class="footer">
+    <div class="container footer-grid">
+        <div class="footer-left">
+            <a href="#">Сертификаты</a>
+            <a href="#">Лицензии</a>
+            <a href="#">Условия сотрудничества</a>
+            <a href="#">Потребности фирмы</a>
+        </div>
+        <div class="footer-center">
+            <div class="social-icons">
+                <i class="fab fa-vk"></i>
+                <i class="fab fa-telegram"></i>
+                <i class="fab fa-tiktok"></i>
+            </div>
+            <div class="news-label">Новости</div>
+        </div>
+        <div class="footer-right">
+            <p>+7 955 555 55 55</p>
+            <p>mk241@gmail.com</p>
+            <p>Г. Москва, ул. Мясина, д. 2</p>
+            <p>Пн - Пт: 10:00 - 21:00</p>
+            <p>Сб - Вс: Выходной</p>
+        </div>
+    </div>
+    <div class="copyright">
+        © 2026 ООО «Мясокомбинат 241». Все права защищены
+    </div>
+</footer>
+
+</body>
+</html>
